@@ -1,2 +1,0 @@
-Luis Emilio García Aguilón
-Luis Antonio Makepeace de León
